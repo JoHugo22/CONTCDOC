@@ -14,7 +14,13 @@ Proyecto académico para la asignatura **Programación Avanzada** de la Universi
 ## Ejecutar
 
 ```bash
-mvn spring-boot:run
+./mvnw spring-boot:run
+```
+
+En Windows:
+
+```powershell
+.\mvnw.cmd spring-boot:run
 ```
 
 En otra terminal:
